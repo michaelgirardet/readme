@@ -1,8 +1,5 @@
-# Michael Girardet
-
 **Software Engineer · Web · Data · AI**
 
-France · Lyon
 
 I build web products with a focus on clean engineering, useful interfaces and production-ready delivery.
 
